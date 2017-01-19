@@ -1,0 +1,2 @@
+When you connect to a Wi-Fi network and choose to save the credentials, they can be later fetched not only by Windows but by anyone who knows where and how to look for them.
+WifiCredentialsViewer creates a snapshot of all saved credentials and displays them instantly.
